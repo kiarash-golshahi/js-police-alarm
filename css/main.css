@@ -1,0 +1,73 @@
+/* CSS Reset */
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+}
+
+/* Alarm */
+.police-alarm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Alarm Light */
+.alarm-light {
+  display: flex;
+  width: 180px;
+  height: 165px;
+  border-radius: 50% 50% 0 0;
+  overflow: hidden;
+}
+.has-blue-shadow {
+  box-shadow: 0 0 15px 10px rgba(30, 136, 229, .4);
+}
+.has-red-shadow {
+  box-shadow: 0 0 15px 10px rgba(244, 67, 54, .4);
+}
+.alarm-light-half {
+  width: 50%;
+  height: 100%;
+}
+
+/* Alaram Blue Light */
+.alarm-blue-light-off {
+  background: linear-gradient(to right, #E3F2FD, #EEEEEE);
+}
+.alarm-blue-light-on {
+  background: linear-gradient(to right, #2196F3, #81D4FA);
+}
+
+/* Alarm Red Light */
+.alarm-red-light-off {
+  background: linear-gradient(to left, #FFEBEE, #EEEEEE);
+}
+.alarm-red-light-on {
+  background: linear-gradient(to left, #F44336, #FF5252);
+}
+
+/* Alarm Base */
+.alarm-top-base {
+  width: 205px;
+  height: 25px;
+  background: linear-gradient(to bottom, #ECF0F5, #B2BAC7);
+  border-radius: 7px;
+}
+.alarm-bottom-base {
+  width: 250px;
+  height: 40px;
+  background: linear-gradient(to bottom, #4E5768, #292E38);
+  border-radius: 15px;
+}
