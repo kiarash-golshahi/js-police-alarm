@@ -1,9 +1,3 @@
-const alarmLight = document.querySelector(".alarm-light");
-setInterval(() => {
-  if (alarmLight.classList.contains("has-blue-shadow")) alarmLight.classList.replace("has-blue-shadow", "has-red-shadow");
-  else alarmLight.classList.replace("has-red-shadow", "has-blue-shadow");
-}, 500);
-
 const blueLight = document.querySelector(".alarm-blue-light");
 setInterval(() => {
   if (blueLight.classList.contains("alarm-blue-light-off")) blueLight.classList.replace("alarm-blue-light-off", "alarm-blue-light-on");
